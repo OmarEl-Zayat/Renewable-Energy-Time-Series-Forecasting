@@ -1,4 +1,4 @@
-# Renewable Energy Time Series Forecasting
+# 🌱 Renewable Energy Time Series Forecasting
 
 Time series analysis and forecasting of total U.S. renewable energy consumption (1973-2023), done twice on the same series: a multiplicative seasonal decomposition with a linear trend for the monthly path, and a Box-Jenkins ARIMA model on the annual series for a five-year projection.
 
